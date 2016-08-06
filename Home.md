@@ -1,1 +1,1 @@
-# MultiScaleEntropy wiki
+[[General MSE algorithm]]
