@@ -58,4 +58,4 @@ These are the steps followed by each alternative:
 
 4. **CMSE**: (1) Moving average; (2) Various downsampled series; (3) Threshold by a fraction of the std.dev. of the original signal; (4) Exclude self-recurrences; (5) Geometric mean over the arithmetic means of recurrences.
 
-5. **CMSE**: (1) Moving average; (2) Various downsampled series; (3) Threshold by a fraction of the std.dev. of the original signal; (4) Exclude self-recurrences; (5) Arithmetic mean over the arithmetic means of recurrences.
+5. **RCMSE**: (1) Moving average; (2) Various downsampled series; (3) Threshold by a fraction of the std.dev. of the original signal; (4) Exclude self-recurrences; (5) Arithmetic mean over the arithmetic means of recurrences.
